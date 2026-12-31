@@ -1,0 +1,15 @@
+[Unit]
+Description=AI Coin Payphone Booth Auto-Start
+After=network.target pipewire.service wireplumber.service bluetooth.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/fahhh/ai-coin-payphone
+ExecStart=/home/fahhh/ai-coin-payphone/ai_booth_env/bin/python /home/fahhh/ai-coin-payphone/src/caller.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

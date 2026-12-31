@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Python virtual environments
+ai_booth_env/
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime temporary audio files
+temp.wav
+response.mp3
+*.wav
+*.mp3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
