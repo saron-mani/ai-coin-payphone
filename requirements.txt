@@ -5,3 +5,4 @@ PyAudio>=0.2.14
 gpiozero>=2.0.1
 lgpio>=0.2.2.0
 python-dotenv>=1.0.1
+Pillow>=10.0.0
