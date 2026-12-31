@@ -155,6 +155,7 @@ For manual step-by-step PipeWire commands, see [docs/AUDIO_BLUETOOTH_SETUP.md](d
 - [Headless Auto-Start with systemd](docs/AUTOSTART_GUIDE.md)
 - [Troubleshooting & Hackathon Fixes](docs/TROUBLESHOOTING.md)
 - [ScrapHack '26 Presentation PDF](docs/presentation/ScrapHack_AI_Coin_Phone_Booth.pdf)
+- [LinkedIn Carousel (5 slides)](docs/presentation/LinkedIn_Carousel.pdf)
 
 ---
 
@@ -172,3 +173,13 @@ Built with scrap, solder, and caffeine at **TinkerHub ScrapHack '26**.
 | ![Team ScrapHack](assets/images/team-scraphack.jpg) | ![Special Thanks](assets/images/scraphack-thanks.jpg) |
 
 *Sahayathinum pinthunakkum snehathode oraayiram poochendukal!*
+
+---
+
+## Acknowledgements
+
+- Fab Lab MEC for the Raspberry Pi.
+- Fab Lab MEC for the breadboards, passive buzzer, and IR sensors.
+- A senior student for the SD card.
+- Mentor Ejo James for his guidance and support.
+- TinkerHub MEC for ScrapHack '26 at SPDK Hall.
